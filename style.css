@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color: white;
+color: black;
+line-height: 1.6;
+}
+
+header {
+background-color: black;
+color: white;
+text-align: center;
+padding: 30px 20px;
+}
+
+nav {
+margin-top: 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+margin: 0 15px;
+padding: 8px 12px;
+}
+
+nav a:hover {
+background-color: dimgray;
+border-radius: 5px;
+}
+
+main {
+width: 90%;
+max-width: 1000px;
+margin: 30px auto;
+}
+
+section h2 {
+font-size: 28px;
+margin-bottom: 20px;
+}
+
+#architecture p {
+color: dimgray;
+}
+
+#multimedia h3 {
+margin: 20px 0 10px;
+}
+
+#multimedia audio {
+width: 80%;
+max-width: 500px;
+}
+
+#multimedia video {
+margin-top: 10px;
+}
+
+#form-section label {
+display: block;
+margin-bottom: 5px;
+font-weight: bold;
+}
+
+#form-section input,
+#form-section select {
+width: 100%;
+padding: 10px;
+border: 1px solid darkgray;
+border-radius: 5px;
+font-size: 15px;
+}
+
+#form-section button {
+padding: 10px 25px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 15px;
+}
+
+footer {
+background-color: black;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 30px;
+}

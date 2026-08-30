@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1: Web Architecture & Semantic HTML5</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+    #architecture article {
+        background-color: white;
+        border: 1px solid white;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 15px 0;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    }
+
+    #architecture article h3 {
+        color: black;
+        margin-bottom: 10px;
+    }
+
+    #multimedia {
+        text-align: center;
+        padding: 30px;
+    }
+
+    #multimedia audio,
+    #multimedia video {
+        margin: 15px auto;
+    }
+
+    #form-section form {
+        background-color: white;
+        max-width: 600px;
+        margin: auto;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    }
+
+    #form-section .form-group {
+        margin-bottom: 18px;
+    }
+</style>
+```
+
+</head>
+
+<body>
+    <header>
+        <h1 style="letter-spacing: 2px; text-transform: uppercase;">
+            Web Architecture & Semantic HTML5
+        </h1>
+
+```
+    <nav>
+        <a href="#architecture">Architecture</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#form-section">Form</a>
+    </nav>
+</header>
+
+<main>
+    <section id="architecture">
+        <h2>Web Architecture</h2>
+
+        <article>
+            <h3>Client-Server Model</h3>
+            <p>
+                The Client-Server Model is a system where a client,
+                such as a web browser, sends requests to a server.
+                The server processes the request and sends the
+                appropriate response back to the client.
+            </p>
+        </article>
+
+        <article>
+            <h3>DNS</h3>
+            <p>
+                DNS stands for Domain Name System. It translates
+                human-readable domain names, such as example.com,
+                into IP addresses that computers use to communicate
+                with each other.
+            </p>
+        </article>
+
+        <article>
+            <h3>HTTP vs HTTPS</h3>
+            <p>
+                HTTP is a protocol used to transfer information between a web browser and a server. 
+                HTTPS is the secure version of HTTP because it encrypts the
+                information exchanged between them.
+            </p>
+        </article>
+    </section>
+
+    <section id="multimedia">
+        <h2>Multimedia</h2>
+
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="horse.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h3>Video</h3>
+        <video controls width="500" style="border: 4px solid black; border-radius: 10px;">
+            <source src="mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+    </section>
+
+    <section id="form-section">
+        <h2>Web Protocol Form</h2>
+
+        <form>
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="protocol">Protocol Selection:</label>
+                <select id="protocol" name="protocol" required>
+                    <option value="">-- Select Protocol --</option>
+                    <option value="http">HTTP</option>
+                    <option value="https">HTTPS</option>
+                </select>
+            </div>
+
+            <button
+                type="submit"
+                style="background-color: black; color: white; font-weight: bold;">
+                Submit
+            </button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p></p>
+</footer>
+```
+
+</body>
+</html>
